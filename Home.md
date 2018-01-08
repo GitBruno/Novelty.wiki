@@ -3,5 +3,9 @@ Here you can find some information about the scripts in this repository, all scr
 
 A lot of these tools are far from perfect, some I use on a daily basis, while others might not have seen the daylight in the latest version of InDesign.
 
-Please feel free to contribute in any way. Reporting bugs, requesting features/scripts or adding new tools/documentation is very much appreciated.
+Any contribution is highly appreciated.
 
+* [Report bugs](https://github.com/GitBruno/Novelty/issues)
+* [Request features/scripts](https://github.com/GitBruno/Novelty/issues)
+* [Add new tools](https://github.com/GitBruno/Novelty/pulls)
+* [Write documentation](https://github.com/GitBruno/Novelty/wiki)
