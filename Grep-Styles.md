@@ -51,9 +51,9 @@ Hyperlinks. `www.brunoherfst.com`
     ((ht|f)tp:\/\/)?w{3,}\.[a-zA-Z0-9_\-.:#/~}]+
 
 ## Widows and orphans (Non-breaking Style)
-Space after A's or I's. `I `
+Space after I's, A's or a's. `I `
 
-    (?<=[\s'"][IA])\s
+    (?<=[\s'"][IAa])\s
 
 Last space in paragraph.
 
