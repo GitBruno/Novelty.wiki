@@ -1,0 +1,61 @@
+Expressions for content styling with GREP-Styles in Adobe InDesign
+
+## Capitals
+Words. `4WD`
+
+    [A-Z\d]{3,}
+
+Sentences. `2 MUCH CAPS 4 YOU`
+
+    [A-Z\d][A-Z\d[:space:]"']*[A-Z\d][A-Z\d]
+
+## Chapter Number
+Chapter number. `Chapter 01`  
+
+    (?i)(chapter)(\s+)((0+)?(\d+))
+
+> Note: Chapter text is in `$1` number in `$3`, Number without leading zero in `$5`
+
+## Starting Quote
+Start quatation for paragraphs using dropcaps. `“` or  `‘`  
+
+    ^['"]
+
+## Ellipsis
+Tracking ellipsis. `. . .`
+
+    (\.\s?\.\s?\.)(\s?\.)?
+
+## Endorsement
+Endorser. `Bruno Herfst`
+
+    (?<=['"—–])([\s\w]+$)
+
+## Ordinals
+Ordinal indicators `nd`
+
+    (?<=\d)((st )|(th )|(rd )|(nd ))
+
+## Time
+Time format. `9.23 | 14:34 | 00:00:00`
+
+    \d*\d[:\.]\d\d([:\.]\d\d)?
+
+Devision. `am | P.M.`
+
+    (?<=\d)\s?([apAP]\.?[mM]\.?)
+
+## URLs
+Hyperlinks. `www.brunoherfst.com`
+
+    ((ht|f)tp:\/\/)?w{3,}\.[a-zA-Z0-9_\-.:#/~}]+
+
+## Widows and orphans (Non-breaking Style)
+Space after A's or I's. `I `
+
+    (?<=[\s'"][IA])\s
+
+Last space in paragraph.
+
+    \s(?=\w+[[:punct:]]*\r)
+
