@@ -1,13 +1,12 @@
 Some Expressions for Indesign's Find/Change to beat manuscripts into submission.
 
-# Spaces
-## Remove spaces (U+0020) that start or end paragraphs
+# Spaces (U+0020) that start or end paragraphs
 
 Find:
 
     ( +(?=[\r]))|((?<=^) +)
 
-Replace:
 
-    //Nothing
+# Editorial notes in brackets: [2-3]
 
+    ^\[.*\]$
