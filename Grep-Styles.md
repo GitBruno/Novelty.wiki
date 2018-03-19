@@ -5,9 +5,11 @@ Words. `4WD`
 
     [A-Z\d]{3,}
 
+
 Sentences. `2 MUCH CAPS 4 YOU`
 
     [A-Z\d][A-Z\d[:space:]"']*[A-Z\d][A-Z\d]
+
 
 ## Chapter Number
 Chapter number. `Chapter 01`  
@@ -16,44 +18,59 @@ Chapter number. `Chapter 01`
 
 > Note: Chapter text is in `$1` number in `$3`, Number without leading zero in `$5`
 
+
 ## Starting Quote
-Start quatation for paragraphs using dropcaps. `“` or  `‘`  
+Start quotation for paragraphs using drop caps. `“` or  `‘`  
 
     ^['"]
+
 
 ## Ellipsis
 Tracking ellipsis. `. . .`
 
     (\.\s?\.\s?\.)(\s?\.)?
 
+
+Space before ellipsis that ends a paragraph.   
+Control width of space before. `#`. . .`LF`
+
+    \s(?=(\.\s?\.\s?\.)([\s\.]+)?\r)
+
+
 ## Endorsement
 Endorser. `Bruno Herfst`
 
     (?<=['"—–])([\s\w]+$)
+
 
 ## Ordinals
 Ordinal indicators `nd`
 
     (?<=\d)((st )|(th )|(rd )|(nd ))
 
+
 ## Time
 Time format. `9.23 | 14:34 | 00:00:00`
 
     \d*\d[:\.]\d\d([:\.]\d\d)?
 
+
 Devision. `am | P.M.`
 
     (?<=\d)\s?([apAP]\.?[mM]\.?)
+
 
 ## URLs
 Hyperlinks. `www.brunoherfst.com`
 
     ((ht|f)tp:\/\/)?w{3,}\.[a-zA-Z0-9_\-.:#/~}]+
 
+
 ## Widows and orphans (Non-breaking Style)
 Space after I's, A's or a's. `I `
 
     (?<=[\s'"][IAa])\s
+
 
 Last space in paragraph.
 
