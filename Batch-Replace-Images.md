@@ -1,6 +1,6 @@
-It can be painful to update low-res RGB files with press-ready files. Generally the filename and extension change.
+[[/img/image_refs.png]]
 
-This shows a quick way to replace images by updating their reference inside an IDML file using Regular Expressions.
+It can be painful to update low-res RGB compositionals with press-ready files. This shows a quick way to replace images by updating their reference inside an IDML file using Regular Expressions.
 
   * Save as IDML
   * Update file references
@@ -54,7 +54,7 @@ Replace with `\1psd` to update extension to `.psd`.
 
 As with ePub, when we zip our IDML file back up, we need to do add the mimetype first, without compression.
 
-    zip -X0 docname.idml docname/mimetype
+    zip -jX0 docname.idml docname/mimetype
 
 Now we can add the rest of the files (with compression), excluding the files we already added (`mimetype`) and those pesky `.DS_Store` files.
 
