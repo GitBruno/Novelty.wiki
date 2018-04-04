@@ -1,6 +1,6 @@
 [[/img/image_refs.png]]
 
-It can be painful to update low-res RGB compositionals with press-ready files. This shows a quick way to replace images by updating their reference inside an IDML file using Regular Expressions.
+It can be painful to update low-res RGB composites with press-ready files. This guide demonstrates how to update these references inside an IDML file using Regular Expressions.
 
   * Save as IDML
   * Update file references
