@@ -1,10 +1,9 @@
-It can be quite painfull to update low-res RGB files with press-ready files. Generally the filename and extension changes.
+It can be painful to update low-res RGB files with press-ready files. Generally the filename and extension change.
 
 This shows a quick way to replace images by updating their reference inside an IDML file using Regular Expressions.
 
-  1. Save file as IDML
-  2. Find and replace filenames inside IDML
-  3. Load IDML back into InDesign 
+  * Save as IDML
+  * Update file references
 
 ## 1. Package IDML
 
@@ -29,7 +28,7 @@ To work with the XML files within the IDML package we need to unzip it first:
 
     unzip docname.idml -d docname
 
-You can also use the [idmlZipUnZip.zip](http://www.indesignsecrets.com/downloads/idmlZipUnZip.zip) droplet if you have permission to run software from unindentified developpers. You can also use this to repack the file as descibed below. 
+You can also use the [idmlZipUnZip.zip](http://www.indesignsecrets.com/downloads/idmlZipUnZip.zip) droplet if you have permission to run software from unidentified developers. You can also use this to repack the file as described below. 
 
 Image references are on multiple places, so we need to target multiple files:
 
@@ -57,9 +56,9 @@ As with ePub, when we zip our IDML file back up, we need to do add the mimetype 
 
     zip -X0 docname.idml docname/mimetype
 
-Now we can add the rest of the files using compression, excluding the files we allready zipped (`mimetype`) and ofcourse we don't want those pesky `.DS_Store` files either.
+Now we can add the rest of the files (with compression), excluding the files we already added (`mimetype`) and those pesky `.DS_Store` files.
 
     cd docname
     zip -rDX9 ../docname.idml * -x *.DS_Store -x mimetype
 
-Now you should be able to open the IDML back into InDesign with updated IDML in InDesign. Your files should have all updated.
+Now we should be able to open the updated IDML file in InDesign. Your links will now automatically update.
