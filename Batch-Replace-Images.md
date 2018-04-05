@@ -45,7 +45,7 @@ It is relativly safe to target all files in the folder. The following expression
 
 It captures two groups, Group 1 is the filename incl. period. Group 2 is the file extension (`jpg`, `jpeg` or `png`)
 
-Replace with `\1psd` to update extension to `.psd`.
+Replace with `\1tif` to update the extension to `.tif`.
 
 > `$1psd` if your engine handles capture groups differently
 
