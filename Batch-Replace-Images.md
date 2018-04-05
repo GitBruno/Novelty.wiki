@@ -47,7 +47,7 @@ It captures two groups, Group 1 is the filename incl. period. Group 2 is the fil
 
 Replace with `\1tif` to update the extension to `.tif`.
 
-> `$1psd` if your engine handles capture groups differently
+> `$1tif` if your engine handles capture groups differently
 
 
 ## 3. Repack IDML
