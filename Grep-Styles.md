@@ -76,3 +76,6 @@ Last space in paragraph.
 
     \s(?=\w+[[:punct:]]*\r)
 
+## Synthetic chemical element
+
+    Am|B[hk]|C[fmn]|D[bs]|Es|F[lm]|Hs|L[rv]|M[dt]|No|R[fg]|Sg|Uu[opst]
