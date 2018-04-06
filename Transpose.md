@@ -1,4 +1,4 @@
-Transposes outer characters or words in selection.
+A shortcut to quickly transpose outer characters or words in your selection.
 
 ## EXAMPLE OUTPUT
 
@@ -12,4 +12,6 @@ Transposes outer characters or words in selection.
 
 > __HINT__ Control-T is unassigned as a shortcut in InDesign
 
-[Transpose.jsx](https://github.com/GitBruno/Novelty/blob/master/Transpose.jsx)
+## Download and Install
+
+Save [Transpose.jsx](https://github.com/GitBruno/Novelty/blob/master/Transpose.jsx) in your [Scripts Folder](https://github.com/GitBruno/Novelty/wiki/Installing-Scripts)
