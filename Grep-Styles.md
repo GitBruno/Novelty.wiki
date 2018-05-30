@@ -3,12 +3,12 @@ Expressions for content styling with GREP-Styles in Adobe InDesign
 ## Capitals
 Words. `4WD`
 
-    [A-Z\d]{3,}
+    \<[A-Z\d]{3,}\>
 
 
-Sentences. `2 MUCH CAPS 4 YOU`
+Sentences. `2 MUCH CAPS 4 U`
 
-    [A-Z\d][A-Z\d[:space:]"']*[A-Z\d][A-Z\d]
+    [A-Z\d][A-Z\d[:space:]"']*[A-Z\d]\>
 
 
 ## Chapter Number
