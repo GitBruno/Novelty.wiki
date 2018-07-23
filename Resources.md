@@ -1,5 +1,3 @@
-# Scripting Resources
-
 ## JavaScript
 
   - [mythbusters](https://mythbusters.js.org) A JavaScript optimization handbook from a high level point of view.
