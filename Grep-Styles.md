@@ -8,7 +8,12 @@ Words. `4WD`
 
 Sentences. `2 MUCH CAPS 4 U`
 
-    [A-Z\d][A-Z\d[:space:]"']*[A-Z\d]\>
+    [A-Z\d][A-Z\d[:space:]"']*[A-Z\d]\b
+
+
+Or if you need something more complex, only digits that are inside all caps:
+
+    (?![\d[:space:]]+)([A-Z\d][A-Z\d[:space:]"']*[A-Z\d])(?![:space:]][\d[:space:]]+)
 
 
 ## Chapter Number
