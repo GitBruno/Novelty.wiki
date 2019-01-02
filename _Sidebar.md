@@ -1,6 +1,5 @@
 # Guides
 * [[Batch Replace Images]]
-* [[Code Signing]]
 * [[Installing Scripts]]
 
 # Regex
